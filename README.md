@@ -326,7 +326,7 @@ Even worse, the AI could execute some code itself.
 
 **AI** (harness, agent, model, ...) has an infinite number of vulnerabilities that can never all be found and resolved. This makes it all more important to pay attention to where a agent obtains its data, watch out for any strange behaviour and question its actions.
 
-### 6. Provide AI Context
+## 6. Provide AI Context
 
 1.  Explain the *problem* you wanna solve to the AI. Also tell the AI *why* it should do something and what your *expected result* is.
 2.  If possible, give the agent access to tools and tests itself so you don't have to relay history.
@@ -335,7 +335,8 @@ Even worse, the AI could execute some code itself.
 
 ## Conclusion
 
-0.  Know your stuff.
+_Know your stuff ;)_
+
 1.  Document Thoroughly.
 2.  An E2E script can autonomously check the codebase.
 3.  You are the developer; you make it happen! Your tool (the AI) is only good for specific problems.
