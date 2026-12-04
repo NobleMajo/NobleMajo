@@ -228,7 +228,10 @@ This list represents key technologies from some of my projects and is not a comp
 <details>
     <summary><b>❗ Vibe coding guide</b></summary>
 
-> **Update Notice (04.12.2026):** This guide was written over the last years. Since then, models, inference engines, and agentic harnesses have significantly improved: they handle much larger contexts, apply deeper reasoning, lesser prompt injections, better sandboxes, and run stronger built-in safeguards then ever before. Agents are now also capable of reliable self-review on their own output, making them far more effective for fast iteration.
+
+
+> ## Update Notice (04.12.2026)
+> This guide was written over the last years. Since then, models, inference engines, and agentic harnesses have significantly improved: they handle much larger contexts, apply deeper reasoning, lesser prompt injections, better sandboxes, and run stronger built-in safeguards then ever before. Agents are now also capable of reliable self-review on their own output, making them far more effective for fast iteration.
 >
 > That said, the core principles below still apply. The risk is never zero, but now its better contained. AI remains a probabilistic tool, not an accountable developer. Use it to iterate faster, keep your verification loops tight, and also you own and pay the price for every line you ship.
 
