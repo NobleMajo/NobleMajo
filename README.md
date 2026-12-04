@@ -238,7 +238,11 @@ Using AI Agents for a lot of tasks can be helpful, but remember: it's only a ***
 
 While you might create something functional, there's a ***significant risk*** of building something that backfires. This could happen by the AI *misrepresenting information* or inadvertently *exposing sensitive data*. If your project isn't something the AI has encountered countless times on the internet (like a **to-do app, Hello World, or a calculator**), then anything *novel* you invent is also new to the AI. It doesn't possess the *foresight of a human developer*; instead, it only estimates statistics up to the next *immediate milestone*.
 
-As always use dev / test environment, seperated from you production, keep reviewing, and use a fitting sandbox if possible.
+The same rules that apply to you applie to your Agent:
+- Use a dev / test environment,
+- seperated from you production,
+- keep reviewing,
+- and use a fitting sandbox, limits and guidelines if possible.
 
 ## Tips
 
