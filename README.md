@@ -228,13 +228,17 @@ This list represents key technologies from some of my projects and is not a comp
 <details>
     <summary><b>❗ Vibe coding guide</b></summary>
 
-## Disclaimer
+> **Update Notice (04.12.2026):** This guide was written over the last years. Since then, models, inference engines, and agentic harnesses have significantly improved: they handle much larger contexts, apply deeper reasoning, lesser prompt injections, better sandboxes, and run stronger built-in safeguards then ever before. Agents are now also capable of reliable self-review on their own output, making them far more effective for fast iteration.
+>
+> That said, the core principles below still apply. The risk is never zero, but now its better contained. AI remains a probabilistic tool, not an accountable developer. Use it to iterate faster, keep your verification loops tight, and also you own and pay the price for every line you ship.
 
-Using AI for micro-tasks can be helpful, but remember: it's only a ***TOOL*** like a very complex calculator that operates on statistics. It's **not** an *intelligent, critically thinking* software engineer.
+## AI is a Tool
 
-While you might create something functional, there's a ***significant risk*** of building something that backfires. This could happen by the AI *misrepresenting information* or inadvertently *exposing sensitive data*.
+Using AI Agents for a lot of tasks can be helpful, but remember: it's only a ***TOOL*** like a very complex calculator that operates on statistics (model) and a operation environment (harness). It's **not** an *intelligent, creative, or critically thinking* software engineer.
 
-If your project isn't something the AI has encountered countless times on the internet (like a **to-do app, Hello World, or a calculator**), then anything *novel* you invent is also new to the AI. It doesn't possess the *foresight of a human developer*; instead, it only estimates statistics up to the next *immediate milestone*.
+While you might create something functional, there's a ***significant risk*** of building something that backfires. This could happen by the AI *misrepresenting information* or inadvertently *exposing sensitive data*. If your project isn't something the AI has encountered countless times on the internet (like a **to-do app, Hello World, or a calculator**), then anything *novel* you invent is also new to the AI. It doesn't possess the *foresight of a human developer*; instead, it only estimates statistics up to the next *immediate milestone*.
+
+As always use dev / test environment, seperated from you production, keep reviewing, and use a fitting sandbox if possible.
 
 ## Tips
 
